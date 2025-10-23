@@ -5,7 +5,7 @@
 * Prioridad: A = Alta, M = Media, B = Baja.
 * Criterio de aceptación: Operaciones clave <20 s; sincronización offline sin duplicados; cortes y reportes verificables; backups diarios comprobables.
 ________________________________________
-Diagrama de Casos de Uso 
+# Diagrama de Casos de Uso 
 Actores: Cliente frecuente; Mesero/Cajero; Gerente; Administrador/Propietario; Pasarela de pago/Wallet; Blockchain (Smart Contracts/DAO).
 ## Representación UML simplificada:
 <img width="847" height="903" alt="lo mejor qeu pude" src="https://github.com/user-attachments/assets/e74d0fda-c342-40a7-af6d-995c9c460ee3" />
@@ -779,10 +779,7 @@ table.MsoTableGrid
 <body lang=EN-US style='tab-interval:36.0pt'>
 <!--StartFragment-->
 
-<p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
-line-height:normal;mso-outline-level:3'><b><span style='font-size:13.5pt;
-font-family:"Times New Roman",serif;mso-fareast-font-family:"Times New Roman"'>Requisitos
-Funcionales <o:p></o:p></span></b></p>
+# REQUISITOS FUNCIONALES
 
 
 ID | Requisito   funcional | Prioridad | Objetivo   relacionado
@@ -1575,10 +1572,7 @@ table.MsoTableGrid
 <body lang=EN-US style='tab-interval:36.0pt'>
 <!--StartFragment-->
 
-<p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
-line-height:normal;mso-outline-level:3'><b><span style='font-size:13.5pt;
-font-family:"Times New Roman",serif;mso-fareast-font-family:"Times New Roman"'>Requisitos
-No Funcionales <o:p></o:p></span></b></p>
+# REQUISITOS NO FUNCIONALES
 
 
 ID | Requisito   no funcional | Métrica   / criterio | Prioridad
@@ -2533,10 +2527,7 @@ table.MsoTableGrid
 <body lang=EN-US style='tab-interval:36.0pt'>
 <!--StartFragment-->
 
-<p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
-line-height:normal;mso-outline-level:3'><b><span style='font-size:13.5pt;
-font-family:"Times New Roman",serif;mso-fareast-font-family:"Times New Roman"'>Requisitos
-de Información <o:p></o:p></span></b></p>
+# REQUISITOS DE INFORMACION
 
 
 ID | Entidad | Elementos   mínimos | Retención   / respaldo
