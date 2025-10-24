@@ -53,6 +53,15 @@ href="file:///C:/Users/edgar/AppData/Local/Temp/msohtmlclip1/01/clip_themedata.t
 <link rel=colorSchemeMapping
 href="file:///C:/Users/edgar/AppData/Local/Temp/msohtmlclip1/01/clip_colorschememapping.xml">
 <!--[if gte mso 9]><xml>
+
+
+***
+![Imagen de WhatsApp 2025-10-24 a las 15 25 55_bc13c245](https://github.com/user-attachments/assets/2841bf0a-7925-48ab-bc71-1e894f4929f4)
+
+
+![Imagen de WhatsApp 2025-10-24 a las 15 13 51_e3fe9ac0](https://github.com/user-attachments/assets/71973c1a-8b36-4270-8537-9e6421155dfd)
+
+
  <w:WordDocument>
   <w:View>Normal</w:View>
   <w:Zoom>0</w:Zoom>
@@ -778,6 +787,13 @@ table.MsoTableGrid
 
 <body lang=EN-US style='tab-interval:36.0pt'>
 <!--StartFragment-->
+
+
+***
+
+![Imagen de WhatsApp 2025-10-24 a las 15 13 51_e3fe9ac0](https://github.com/user-attachments/assets/457a2467-8243-4c80-91ad-fba0652391d1)
+
+![Imagen de WhatsApp 2025-10-24 a las 15 25 55_bbb8034b](https://github.com/user-attachments/assets/c6bfd1c3-68a5-444b-99e5-4ab4dda966cd)
 
 # REQUISITOS FUNCIONALES
 
