@@ -1570,20 +1570,20 @@ table.MsoTableGrid
 
 
 
-ID | Requisito   funcional | Prioridad | Objetivo   relacionado
--- | -- | -- | --
-RF-01 | Tomar   pedidos en sitio, para recoger y a domicilio | A | OBJ-01
-RF-02 | Procesar   pagos: efectivo, tarjeta, transferencia, wallets | A | OBJ-06
-RF-03 | Control de   caja y cortes diarios con conciliación | A | OBJ-03, OBJ-08
-RF-04 | Fidelización:   acumular y canjear puntos via smart contracts | A | OBJ-02
-RF-05 | Reportes:   ventas diarias, top productos, métricas clave | A | OBJ-05
-RF-06 | Roles y   permisos: mesero, cajero, gerente, admin | A | OBJ-03
-RF-07 | Operación   offline con cola y sincronización segura | A | OBJ-04
-RF-08 | Escalabilidad   para múltiples sucursales y perfiles por sede | M | OBJ-07
-RF-09 | Registrar   peticiones especiales (extras, notas) | M | OBJ-01
-RF-10 | Cálculo   automático de impuestos y descuentos | A | OBJ-08
-RF-11 | Anclaje de   hash de cortes/reportes en blockchain (por lotes) | M | OBJ-03
-RF-12 | Backups   automáticos al cierre de jornada/sesión | A | OBJ-03
+ID | Requisito   funcional | Prioridad 
+-- | -- | -- 
+RF-01 | Tomar   pedidos en sitio, para recoger y a domicilio | A 
+RF-02 | Procesar   pagos: efectivo, tarjeta, transferencia, wallets | A 
+RF-03 | Control de   caja y cortes diarios con conciliación | A 
+RF-04 | Fidelización:   acumular y canjear puntos via smart contracts | A 
+RF-05 | Reportes:   ventas diarias, top productos, métricas clave | A 
+RF-06 | Roles y   permisos: mesero, cajero, gerente, admin | A 
+RF-07 | Operación   offline con cola y sincronización segura | A 
+RF-08 | Escalabilidad   para múltiples sucursales y perfiles por sede | M 
+RF-09 | Registrar   peticiones especiales (extras, notas) | M 
+RF-10 | Cálculo   automático de impuestos y descuentos | A 
+RF-11 | Anclaje de   hash de cortes/reportes en blockchain (por lotes) | M 
+RF-12 | Backups   automáticos al cierre de jornada/sesión | A 
 
 
 
