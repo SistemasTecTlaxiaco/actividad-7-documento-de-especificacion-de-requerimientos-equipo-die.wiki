@@ -1550,7 +1550,7 @@ table.MsoTableGrid
 
 ***
 
-![Imagen de WhatsApp 2025-10-24 a las 15 13 51_e3fe9ac0](https://github.com/user-attachments/assets/457a2467-8243-4c80-91ad-fba0652391d1)
+
 
 ![Imagen de WhatsApp 2025-10-24 a las 15 25 55_bbb8034b](https://github.com/user-attachments/assets/c6bfd1c3-68a5-444b-99e5-4ab4dda966cd)
 
